@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Поддержать проект / Support the project
+    url: https://boosty.to/totsvoice
+    about: Перевод и озвучка языков оплачиваются сборами на Boosty. The translation and the voice-over of the languages are paid for by the fundraisers on Boosty.
+  - name: Сайт проекта / Project site
+    url: https://famousmonsterr.github.io/totsvoice-site/
+    about: Прогресс языков, демо и сборы. Progress of the languages, demos and fundraisers.
+  - name: Проблема с безопасностью / Security problem
+    url: https://github.com/FamousMonsterr/TotsVoice/security/advisories/new
+    about: Не сообщайте о ней в открытом issue. Please do not report it in a public issue.

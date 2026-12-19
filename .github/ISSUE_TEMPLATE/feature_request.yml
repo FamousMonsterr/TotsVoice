@@ -1,0 +1,33 @@
+name: Предложение / Feature request
+description: Идея для мода, установщика или сайта. An idea for the mod, the installer or the site.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project: https://github.com/FamousMonsterr/TotsVoice
+  - type: textarea
+    id: problem
+    attributes:
+      label: Зачем / The problem
+      description: Чего не хватает или что неудобно. What is missing or inconvenient.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Как вы видите решение / The solution you imagine
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Касается / Area
+      options:
+        - мод в игре / the mod in the game
+        - установщик / the installer
+        - сайт и документация / the site and the documentation
+        - другое / other
+    validations:
+      required: true

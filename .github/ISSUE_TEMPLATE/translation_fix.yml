@@ -1,0 +1,65 @@
+name: Правка перевода / Translation fix
+description: Ошибка или опечатка в тексте языка. A mistake in the text of a language.
+title: "[Text] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project: https://github.com/FamousMonsterr/TotsVoice
+
+        Ошибки и опечатки **в текстах проекта** — переводах проекта и официальных языков игры
+        (реплика звучит коряво, неверно или с обрывком фразы). Таблицы текстов не правят
+        вручную: правку вносит автор проекта, и таблица пересобирается. Тексты сторонних
+        переводов сюда копировать нельзя.
+
+        Mistakes in the **texts of the project** — its own translations and the official
+        languages of the game (a line sounds awkward, wrong or as a fragment). The text tables
+        are not edited by hand: the author of the project applies the fix and the table is rebuilt.
+        Texts of other translations must not be copied here.
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Язык / Language
+      options:
+        - ru
+        - de
+        - fr
+        - es
+        - es-LA
+        - it
+        - pt-BR
+        - pl
+        - tr
+        - ja
+        - ko
+        - zh-CN
+        - zh-TW
+        - other
+    validations:
+      required: true
+  - type: input
+    id: key
+    attributes:
+      label: Идентификатор / Identifier
+      description: Идентификатор реплики (DFr_…) для диалогов или ключ строки интерфейса. The line id (DFr_…) for dialogues or the key of an interface string.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Сейчас / Now
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Должно быть / Should be
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Почему / Why
+    validations:
+      required: false

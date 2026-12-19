@@ -1,0 +1,70 @@
+name: Проблема с репликой / Problem with a line
+description: "Реплика звучит неверно: не те слова, обрезана, чужой голос, не звучит. A line sounds wrong or does not play."
+title: "[Line] "
+labels: ["voice"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project: https://github.com/FamousMonsterr/TotsVoice
+
+        Идентификатор реплики — `DFr_` и 8 знаков; он есть в журнале мода (при включённом
+        log_lines) и в имени файла записи в папке `_voice` игры.
+
+        The identifier of a line is `DFr_` and 8 characters; it is written in the mod's log
+        (with log_lines on) and in the file name of the record in the game's `_voice` folder.
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Язык озвучки / Voice language
+      options:
+        - ru
+        - de
+        - fr
+        - es
+        - es-LA
+        - it
+        - pt-BR
+        - pl
+        - tr
+        - ja
+        - ko
+        - zh-CN
+        - zh-TW
+        - other
+    validations:
+      required: true
+  - type: input
+    id: take
+    attributes:
+      label: Идентификатор реплики / Line id
+      placeholder: "DFr_00132EC6  (или / or DFr_00132EC6_f)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Что не так / What is wrong
+      options:
+        - не те слова / wrong words
+        - реплика обрезана / the line is cut off
+        - звучит чужой голос / a wrong voice
+        - реплика не звучит / the line does not play
+        - слышен лишний шум, шипение, обрыв / noise, hiss, glitch
+        - не тот вариант (для героя другого пола) / wrong variant for the hero's gender
+        - другое / other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Подробности / Details
+      description: Что должно прозвучать и что слышно. What should be heard and what is heard.
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Выпуск мода / Mod release
+    validations:
+      required: true

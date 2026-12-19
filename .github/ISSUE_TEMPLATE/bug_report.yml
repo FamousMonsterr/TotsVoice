@@ -1,0 +1,75 @@
+name: Ошибка / Bug
+description: Мод не работает, работает неправильно или игра ведёт себя странно. The mod does not work or behaves wrongly.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Project: https://github.com/FamousMonsterr/TotsVoice
+
+        **Never paste API keys, tokens or account data here.** The mod's log can contain the
+        text of dialogue lines: attach only the part that is needed.
+
+        **Не вставляйте сюда ключи, токены и данные аккаунтов.** Журнал мода может содержать
+        текст реплик — приложите только нужный фрагмент.
+  - type: textarea
+    id: what
+    attributes:
+      label: Что происходит / What happens
+      description: Опишите, что видно и слышно. Describe what you see and hear.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить / Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что должно было быть / What you expected
+    validations:
+      required: false
+  - type: input
+    id: release
+    attributes:
+      label: Выпуск мода / Mod release
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Версия игры и её язык / Game version and its language
+      placeholder: "1.0.x, Russian"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Журнал / Log
+      description: Последние строки TotSVoice.log без текста реплик. The last lines of TotSVoice.log without the text of the lines.
+    validations:
+      required: false
+  - type: textarea
+    id: ini
+    attributes:
+      label: Настройки / Settings
+      description: Изменённые строки TotSVoice.ini. The lines of TotSVoice.ini that you changed.
+    validations:
+      required: false
